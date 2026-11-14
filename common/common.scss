@@ -75,6 +75,10 @@
   gap: 0.35rem 0.75rem;
   margin-top: 0.6rem;
 
+  @media screen and (width > 800px) {
+    justify-content: center;
+  }
+
   // The gaps between pills fall through to the category link underneath.
   pointer-events: none;
 
