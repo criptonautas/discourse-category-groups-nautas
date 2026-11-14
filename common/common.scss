@@ -64,6 +64,11 @@
 // The inner box carries Horizon's rounder background; the box's own would show at the corners.
 .custom-category-group li.category-box {
   background: transparent;
+
+  &,
+  .category-box-inner {
+    border-radius: 20px; // Horizon's card radius, so the hover border is rounded in every theme
+  }
 }
 
 .custom-category-group .subcategories {
@@ -79,6 +84,10 @@
 
   .badge-category__wrapper {
     font-size: var(--font-0);
+
+    @media screen and (width > 800px) {
+      font-size: var(--font-up-1);
+    }
   }
 
   .badge-category .d-icon {
