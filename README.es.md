@@ -13,5 +13,6 @@ Diferencias con el original:
 - Los enlaces extra usan la misma estructura que las cajas de categoría.
 - Los enlaces extra se pueden traducir.
 - Las subcategorías se pueden listar en un grupo, y su padre deja de repetirlas como pills.
+- Las cajas de categoría tienen esquinas redondeadas, y las pills de subcategoría son más fáciles de leer y tocar: texto más grande y centrado en escritorio, y un clic entre pills abre la categoría padre.
 
 Texto de este README bajo [CC BY-NC-SA 4.0](CC-BY-NC-SA-4.0.txt).

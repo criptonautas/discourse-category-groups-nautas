@@ -13,6 +13,7 @@ Differences from the original:
 - Extra links use the same markup as category boxes.
 - Extra links can be translated.
 - Subcategories can be listed in a group, and their parent stops repeating them as pills.
+- Category boxes have rounded corners, and subcategory pills are easier to read and tap: larger text and centered on desktop, with clicks between pills opening the parent category.
 
 Text of this README under [CC BY-NC-SA 4.0](CC-BY-NC-SA-4.0.txt).
 
